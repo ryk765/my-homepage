@@ -659,7 +659,22 @@ export default function App() {
         </div>
 
         <footer className="mt-10 border-t border-sky-100 pt-6 text-xs text-slate-400">
-          © {new Date().getFullYear()} {PROFILE.nameEn}.
+          <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
+            <div>
+              <p className="font-medium text-slate-500">更新履歴</p>
+              <ol className="mt-2 space-y-1">
+                <li>
+                  <span className="mr-2 font-medium text-slate-500">v1.0.1</span>
+                  2026.12.19 — 更新履歴を掲載
+                </li>
+                <li>
+                  <span className="mr-2 font-medium text-slate-500">v1.0.0</span>
+                  2026.03.13 — サイト公開
+                </li>
+              </ol>
+            </div>
+            <p className="shrink-0">© {new Date().getFullYear()} {PROFILE.nameEn}.</p>
+          </div>
         </footer>
       </div>
     </div>

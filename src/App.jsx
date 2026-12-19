@@ -54,6 +54,7 @@ const ACHIEVEMENTS = {
 
 const SOCIETIES = [
   "日本産業技術教育学会（JSTE）: 学生会員",
+  "情報処理学会(IPSJ)： 学生会員",
 ];
 
 const CONTACT = {
@@ -664,12 +665,16 @@ export default function App() {
               <p className="font-medium text-slate-500">更新履歴</p>
               <ol className="mt-2 space-y-1">
                 <li>
+                  <span className="mr-2 font-medium text-slate-500">v1.0.2</span>
+                  2026.12.20 - 学会発表について掲載
+                </li>
+                <li>
                   <span className="mr-2 font-medium text-slate-500">v1.0.1</span>
-                  2026.12.19 — 更新履歴を掲載
+                  2026.12.19 - 更新履歴を掲載
                 </li>
                 <li>
                   <span className="mr-2 font-medium text-slate-500">v1.0.0</span>
-                  2026.03.13 — サイト公開
+                  2026.03.13 - サイト公開
                 </li>
               </ol>
             </div>
